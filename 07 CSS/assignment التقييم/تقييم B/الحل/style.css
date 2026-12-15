@@ -1,0 +1,71 @@
+/* ===== الحل النموذجي — النسخة 2: بطاقة باقة اشتراك =====
+   يستخدم محتوى المحاضرتين 1 و 2 فقط (دون flex/grid/position/float) */
+
+/* المعيار 1: تنسيق عام للصفحة — نوع خط + لون خلفية */
+body {
+  font-family: Tahoma, Arial, sans-serif;   /* نوع الخط */
+  background-color: #f6f0e8;                 /* لون الخلفية */
+}
+
+/* المعيار 2: محدّد المعرّف #id للعنوان */
+#page-title {
+  color: #8a6d1f;        /* المعيار 3: لون النص */
+  font-size: 32px;       /* المعيار 3: حجم الخط */
+  text-align: center;
+}
+
+/* المعيار 2: محدّد الفئة .class للبطاقة
+   المعيار 4: نموذج الصندوق — المسافة الداخلية + الإطار + الزوايا الدائرية
+   المعيار 5: العرض + التوسيط الأفقي + الحدّ الأقصى للعرض */
+.card {
+  background-color: #ffffff;         /* المعيار 3: لون الخلفية */
+  padding: 20px;                     /* المسافة الداخلية padding */
+  border: 1px solid #e0c98a;         /* الإطار border */
+  border-radius: 12px;               /* الزوايا الدائرية */
+  width: 80%;                        /* العرض */
+  max-width: 320px;                  /* الحدّ الأقصى للعرض max-width */
+  margin: 30px auto;                 /* الهامش auto = توسيط أفقي */
+  text-align: center;
+}
+
+/* المعيار 6: الشارة دائرية (عرض = ارتفاع + زوايا 50%) */
+.badge {
+  width: 90px;
+  height: 90px;
+  background-color: #d4af37;
+  border-radius: 50%;
+  margin: 0 auto 15px auto;          /* توسيط الشارة */
+}
+
+/* المعيار 2: تجميع محدّدَين يشتركان في التنسيق نفسه */
+.plan, .price {
+  color: #333333;
+}
+.plan  { font-size: 22px; }
+.price { font-size: 18px; color: #8a6d1f; }
+
+.desc {
+  font-size: 14px;
+  color: #4b5563;
+}
+
+/* المعيار 6: المزايا في سطر واحد باستخدام display: inline-block */
+.feature {
+  display: inline-block;
+  background-color: #f6ecd2;
+  color: #8a6d1f;
+  font-size: 13px;
+  padding: 5px 10px;
+  border-radius: 8px;
+}
+
+/* المعيار 6: الزر على هيئة صندوق (مسافة داخلية + خلفية + زوايا) */
+.btn {
+  display: inline-block;
+  background-color: #d4af37;
+  color: #ffffff;
+  font-size: 15px;
+  padding: 10px 24px;
+  border-radius: 8px;
+  margin-top: 18px;
+}
