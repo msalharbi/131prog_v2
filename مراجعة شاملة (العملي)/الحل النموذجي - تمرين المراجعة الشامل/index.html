@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بطاقتي التعريفية التفاعلية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 2) الترويسة: الاسم + شعار قصير -->
+  <header>
+    <h1 id="site-title">خالد أحمد</h1>
+    <p class="slogan">متدرب تطوير ويب - أبني صفحاتي الأولى</p>
+  </header>
+
+  <main>
+
+    <!-- 3) نبذة عني بقائمة تعريفية dl -->
+    <section class="card" id="about">
+      <h2>نبذة عني</h2>
+      <dl>
+        <dt>الاسم</dt>
+        <dd>خالد أحمد</dd>
+        <dt>التخصص</dt>
+        <dd>تطوير الويب</dd>
+        <dt>المدينة</dt>
+        <dd>الرياض</dd>
+      </dl>
+    </section>
+
+    <!-- 4) مهاراتي (ul) ودوراتي (ol) -->
+    <section class="card" id="skills">
+      <h2>مهاراتي</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>حل المشكلات</li>
+      </ul>
+    </section>
+
+    <section class="card" id="courses">
+      <h2>دوراتي</h2>
+      <ol>
+        <li>مبادئ برمجة صفحات الويب</li>
+        <li>قواعد البيانات</li>
+        <li>أساسيات البرمجة</li>
+      </ol>
+    </section>
+
+    <!-- 5) جدول الخبرات مع colspan -->
+    <section class="card" id="experience">
+      <h2>جدول الخبرات</h2>
+      <table border="1">
+        <tr>
+          <th colspan="3">خبراتي ومشاريعي</th>
+        </tr>
+        <tr>
+          <th>الجهة</th>
+          <th>الدور</th>
+          <th>المدة</th>
+        </tr>
+        <tr>
+          <td>معهد تقني</td>
+          <td>متدربة</td>
+          <td>فصل دراسي</td>
+        </tr>
+        <tr>
+          <td>مشروع شخصي</td>
+          <td>مطورة واجهات</td>
+          <td>شهر</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- 6) نموذج تواصل -->
+    <section class="card" id="contact">
+      <h2>تواصل معي</h2>
+      <form>
+        <p>
+          <label for="name">الاسم:</label>
+          <input type="text" id="name" name="name" placeholder="اكتب اسمك" required>
+        </p>
+
+        <p>كيف تقيم صفحتي؟</p>
+        <p>
+          <label><input type="radio" name="rating" value="excellent"> ممتازة</label>
+          <label><input type="radio" name="rating" value="good"> جيدة</label>
+          <label><input type="radio" name="rating" value="normal"> عادية</label>
+        </p>
+
+        <p>ما الذي أعجبك؟</p>
+        <p>
+          <label><input type="checkbox" name="likes" value="design"> التصميم</label>
+          <label><input type="checkbox" name="likes" value="content"> المحتوى</label>
+          <label><input type="checkbox" name="likes" value="interaction"> التفاعل</label>
+        </p>
+
+        <p>
+          <label for="notes">ملاحظاتك:</label>
+          <textarea id="notes" name="notes" placeholder="اكتب ملاحظاتك هنا" required></textarea>
+        </p>
+
+        <button type="submit">إرسال</button>
+      </form>
+    </section>
+
+    <!-- 8) زر التفاعل: يستدعي دالة JavaScript -->
+    <p>
+      <button class="btn" onclick="showWelcome()">رحب بي</button>
+      <a class="btn" href="#about">عودة للأعلى</a>
+    </p>
+
+  </main>
+
+  <footer>
+    <p>راسلني: <a href="mailto:me@example.com">me@example.com</a></p>
+    <p>جميع الحقوق محفوظة 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

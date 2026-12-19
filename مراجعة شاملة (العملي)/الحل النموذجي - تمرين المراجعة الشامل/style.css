@@ -1,0 +1,85 @@
+/* الخط العام لكل الصفحة - المحدد العام */
+* {
+  font-family: Tahoma, sans-serif;
+}
+
+/* خلفية الصفحة - لون Hex */
+body {
+  background-color: #fdf6ec;
+}
+
+/* الترويسة - لون RGB للخلفية واسم اللون للنص */
+header {
+  background-color: rgb(111, 78, 55);
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+#site-title {
+  font-size: 40px;
+}
+
+.slogan {
+  font-size: 18px;
+}
+
+/* توسيط منطقة المحتوى وجعلها متجاوبة */
+main {
+  width: 100%;
+  max-width: 600px;
+  margin: auto;
+  padding: 16px;
+}
+
+/* البطاقة كصندوق: مسافة داخلية وإطار وزوايا دائرية وهامش */
+.card {
+  background-color: white;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin: 12px 0;
+}
+
+/* محدد العنصر + محدد جماعي */
+h2 {
+  color: darkgreen;
+}
+
+dt {
+  font-weight: bold;
+}
+
+/* الجدول */
+table {
+  width: 100%;
+}
+
+th {
+  background-color: #f0e6d6;
+}
+
+/* الأزرار: inline-block لتقبل الأبعاد وتبقى في سطر واحد */
+.btn {
+  display: inline-block;
+  width: 150px;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 6px;
+  background-color: darkgreen;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+}
+
+/* التذييل */
+footer {
+  background-color: #333333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+footer a {
+  color: white;
+}
